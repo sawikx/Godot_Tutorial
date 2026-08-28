@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bvmixvsnxnben"]
+
+[ext_resource type="Script" uid="uid://d0105tgxswlbx" path="res://Node2d.cs" id="1_0e48y"]
+[ext_resource type="PackedScene" uid="uid://s5jpnhq1abiu" path="res://sprite_2d.tscn" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=400571139]
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" parent="." unique_id=954683173 instance=ExtResource("1_wtcfe")]
+
+[node name="BlinkingTimer" type="Timer" parent="Sprite2D" unique_id=1288667496]
+autostart = true
+
+[node name="Button" type="Button" parent="." unique_id=512814622]
+offset_right = 209.0
+offset_bottom = 80.0
+text = "Toggle motion"
+
+[connection signal="pressed" from="Button" to="Sprite2D" method="_on_button_pressed"]
