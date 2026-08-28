@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dpl87ty3v4wmp"]
+
+[node name="Label" type="Label" unique_id=112177565]
+offset_left = 121.0
+offset_top = 105.0
+offset_right = 205.0
+offset_bottom = 128.0
+text = "Hello word"

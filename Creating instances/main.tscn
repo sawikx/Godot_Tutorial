@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://b0f7p521rmxcg"]
+
+[ext_resource type="PackedScene" uid="uid://dmxefpw4k586y" path="res://WallProstokat.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://bsu3bj1f3lxc6" path="res://ball.tscn" id="2_h2yge"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_h2yge"]
+friction = 0.81
+bounce = 0.71
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0xm2m"]
+bounce = 0.85
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_7mycd"]
+bounce = 0.5
+
+[sub_resource type="DrawableTexture2D" id="DrawableTexture2D_0xm2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_06v1s"]
+size = Vector2(226, 20)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_lquwl"]
+friction = 0.7
+bounce = 0.61
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1bvp3"]
+friction = 0.51
+bounce = 0.28
+
+[node name="Main" type="Node" unique_id=757484974]
+
+[node name="Ball" parent="." unique_id=1737607986 instance=ExtResource("2_h2yge")]
+position = Vector2(296, 79)
+physics_material_override = SubResource("PhysicsMaterial_h2yge")
+
+[node name="WallContainer" type="Node" parent="." unique_id=2005982248]
+
+[node name="RigidBody2D" parent="WallContainer" unique_id=279066106 instance=ExtResource("1_0xm2m")]
+position = Vector2(313, 101)
+rotation = -3.57011
+scale = Vector2(3.057993, 0.74347335)
+physics_material_override = SubResource("PhysicsMaterial_0xm2m")
+
+[node name="wall" type="StaticBody2D" parent="WallContainer" unique_id=1995208484]
+position = Vector2(202.00002, 233)
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+physics_material_override = SubResource("PhysicsMaterial_7mycd")
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall" unique_id=1211983699]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall" unique_id=1886277845]
+position = Vector2(136, 118)
+shape = SubResource("RectangleShape2D_06v1s")
+one_way_collision_direction = Vector2(0, -1)
+
+[node name="wall2" type="RigidBody2D" parent="WallContainer" unique_id=1034660326]
+position = Vector2(361.00003, 266.00006)
+rotation = -0.52480406
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+gravity_scale = 0.0
+can_sleep = false
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall2" unique_id=1506097899]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall2" unique_id=801320911]
+position = Vector2(136, 118)
+shape = SubResource("RectangleShape2D_06v1s")
+
+[node name="wall3" type="RigidBody2D" parent="WallContainer" unique_id=1494274273]
+position = Vector2(48, 141)
+rotation = 0.40233174
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+gravity_scale = 0.0
+can_sleep = false
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall3" unique_id=289985]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall3" unique_id=614592118]
+position = Vector2(136, 118)
+shape = SubResource("RectangleShape2D_06v1s")
+one_way_collision_direction = Vector2(0, -1)
+
+[node name="wall4" type="RigidBody2D" parent="WallContainer" unique_id=2025121135]
+position = Vector2(453.00003, 372.99997)
+rotation = -1.5254982
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+gravity_scale = 0.0
+can_sleep = false
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall4" unique_id=1200299410]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall4" unique_id=1621403305]
+position = Vector2(136, 118)
+shape = SubResource("RectangleShape2D_06v1s")
+
+[node name="wall5" type="RigidBody2D" parent="WallContainer" unique_id=1813923343]
+position = Vector2(154.00002, 23)
+rotation = 1.5694206
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+gravity_scale = 0.0
+can_sleep = false
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall5" unique_id=549653940]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall5" unique_id=2111665550]
+position = Vector2(136, 118)
+shape = SubResource("RectangleShape2D_06v1s")
+one_way_collision_direction = Vector2(0, -1)
+
+[node name="wall6" type="RigidBody2D" parent="WallContainer" unique_id=550454972]
+position = Vector2(169, 29.000015)
+scale = Vector2(1.0353338, 1.092997)
+disable_mode = 1
+gravity_scale = 0.0
+can_sleep = false
+freeze = true
+
+[node name="Sprite2D" type="Sprite2D" parent="WallContainer/wall6" unique_id=594603534]
+position = Vector2(136.18799, 118.93901)
+scale = Vector2(3.5125234, 0.33613685)
+texture = SubResource("DrawableTexture2D_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallContainer/wall6" unique_id=1817883718]
+position = Vector2(136.18797, 118.02409)
+shape = SubResource("RectangleShape2D_06v1s")
+
+[node name="Ball2" parent="." unique_id=1099456253 instance=ExtResource("2_h2yge")]
+position = Vector2(105.000015, 64)
+physics_material_override = SubResource("PhysicsMaterial_lquwl")
+
+[node name="Ball3" parent="." unique_id=686074045 instance=ExtResource("2_h2yge")]
+position = Vector2(451, 176)
+physics_material_override = SubResource("PhysicsMaterial_1bvp3")
